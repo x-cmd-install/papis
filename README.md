@@ -24,6 +24,16 @@ Total: **88,934** lines of code across **372** files in the top 5 languages.
 | ReStructuredText | 2,911 | 0 | 1,289 | 48 |
 | Yaml | 1,724 | 0 | 0 | 5 |
 
+## OpenSSF Scorecard
+
+Overall score: **4.6 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (2/10) — Found 2/8 approved changesets -- score normalized to 2
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## Source
 
 - **Upstream**: <https://github.com/papis/papis>
@@ -38,7 +48,7 @@ Total: **88,934** lines of code across **372** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,811 · **Forks**: 134 · **Open issues**: 459 · **Contributors**: 61
+- **Stars**: 1,812 · **Forks**: 134 · **Open issues**: 459 · **Contributors**: 61
 
 ## Totals (cumulative)
 
@@ -48,12 +58,12 @@ Total: **88,934** lines of code across **372** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 9 | 4 | 3 | 0 | 8 |
-| last60d | 2026-09-30 | 0 | 13 | 4 | 3 | 1 | 15 |
-| 90d | 2026-08-31 | 1 | 18 | 6 | 4 | 2 | 30 |
-| last180d | 2026-06-02 | 2 | 53 | 7 | 13 | 5 | 116 |
-| 360d | 2025-12-04 | 3 | 100 | 9 | 25 | 14 | 214 |
-| last720d | 2024-12-09 | 4 | 189 | 11 | 59 | 25 | 468 |
+| 30d | 2026-10-31 | 0 | 9 | 4 | 3 | 0 | 8 |
+| last60d | 2026-10-01 | 0 | 11 | 4 | 3 | 1 | 15 |
+| 90d | 2026-09-01 | 1 | 17 | 6 | 4 | 2 | 30 |
+| last180d | 2026-06-03 | 2 | 53 | 7 | 13 | 5 | 116 |
+| 360d | 2025-12-05 | 3 | 100 | 9 | 25 | 14 | 214 |
+| last720d | 2024-12-10 | 4 | 189 | 11 | 59 | 25 | 468 |
 
 ## Release assets
 
@@ -71,4 +81,4 @@ Install metadata for papis lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:58:45Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:40:25Z._
