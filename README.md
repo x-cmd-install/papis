@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.16.1` (2026-09-13)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-03
 - **Assets in release**: 2
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 656 · **Open PRs**: 14 · **Closed issues**: 388 · **Open issues**: 71 · **Commits**: 3674
+- **Releases**: 14 · **Merged PRs**: 657 · **Open PRs**: 15 · **Closed issues**: 388 · **Open issues**: 71 · **Commits**: 3675
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 8 | 5 | 3 | 0 | 11 |
-| last60d | 2026-10-03 | 0 | 13 | 5 | 3 | 1 | 18 |
-| 90d | 2026-09-03 | 1 | 20 | 7 | 4 | 2 | 33 |
-| last180d | 2026-06-05 | 2 | 56 | 8 | 13 | 5 | 119 |
-| 360d | 2025-12-07 | 3 | 103 | 10 | 25 | 14 | 217 |
-| last720d | 2024-12-12 | 4 | 192 | 12 | 59 | 25 | 471 |
+| 30d | 2026-11-04 | 0 | 9 | 5 | 3 | 0 | 12 |
+| last60d | 2026-10-05 | 0 | 14 | 6 | 3 | 1 | 19 |
+| 90d | 2026-09-05 | 1 | 21 | 8 | 4 | 2 | 34 |
+| last180d | 2026-06-07 | 2 | 57 | 9 | 13 | 5 | 120 |
+| 360d | 2025-12-09 | 3 | 104 | 11 | 25 | 14 | 218 |
+| last720d | 2024-12-14 | 4 | 193 | 13 | 59 | 25 | 472 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for papis lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:03:50Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:49:39Z._
