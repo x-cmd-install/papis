@@ -14,25 +14,15 @@ x install papis
 
 ## Code insight
 
-Total: **88,934** lines of code across **372** files in the top 5 languages.
+Total: **88,961** lines of code across **372** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 39,455 | 0 | 0 | 57 |
-| Python | 28,687 | 1,514 | 7,327 | 233 |
+| Python | 28,714 | 1,514 | 7,336 | 233 |
 | Html | 14,653 | 403 | 3,457 | 29 |
 | ReStructuredText | 2,911 | 0 | 1,289 | 48 |
 | Yaml | 1,724 | 0 | 0 | 5 |
-
-## OpenSSF Scorecard
-
-Overall score: **4.6 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (2/10) — Found 2/8 approved changesets -- score normalized to 2
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -43,27 +33,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.16.1` (2026-09-13)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-07
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 1,812 · **Forks**: 134 · **Open issues**: 459 · **Contributors**: 61
+- **Stars**: 1,813 · **Forks**: 134 · **Open issues**: 460 · **Contributors**: 61
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 657 · **Open PRs**: 15 · **Closed issues**: 388 · **Open issues**: 71 · **Commits**: 3675
+- **Releases**: 14 · **Merged PRs**: 658 · **Open PRs**: 15 · **Closed issues**: 388 · **Open issues**: 72 · **Commits**: 3677
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 9 | 5 | 3 | 0 | 0 |
-| last60d | 2026-10-07 | 0 | 14 | 6 | 3 | 1 | 0 |
-| 90d | 2026-09-07 | 1 | 21 | 8 | 4 | 2 | 0 |
-| last180d | 2026-06-09 | 2 | 57 | 9 | 13 | 5 | 0 |
-| 360d | 2025-12-11 | 3 | 104 | 11 | 25 | 14 | 0 |
-| last720d | 2024-12-16 | 4 | 193 | 13 | 59 | 25 | 472 |
+| 30d | 2026-11-08 | 0 | 10 | 5 | 3 | 1 | 13 |
+| last60d | 2026-10-09 | 0 | 15 | 6 | 3 | 2 | 20 |
+| 90d | 2026-09-09 | 1 | 21 | 8 | 4 | 3 | 26 |
+| last180d | 2026-06-11 | 2 | 58 | 9 | 13 | 6 | 119 |
+| 360d | 2025-12-13 | 3 | 105 | 11 | 25 | 15 | 217 |
+| last720d | 2024-12-18 | 4 | 194 | 13 | 59 | 26 | 474 |
 
 ## Release assets
 
@@ -81,4 +71,4 @@ Install metadata for papis lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:14:21Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:54:12Z._
