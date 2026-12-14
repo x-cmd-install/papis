@@ -38,22 +38,22 @@ Total: **88,966** lines of code across **372** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,814 · **Forks**: 135 · **Open issues**: 461 · **Contributors**: 62
+- **Stars**: 1,814 · **Forks**: 136 · **Open issues**: 461 · **Contributors**: 62
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 661 · **Open PRs**: 15 · **Closed issues**: 389 · **Open issues**: 72 · **Commits**: 3680
+- **Releases**: 14 · **Merged PRs**: 661 · **Open PRs**: 16 · **Closed issues**: 389 · **Open issues**: 72 · **Commits**: 3680
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 13 | 5 | 3 | 1 | 12 |
-| last60d | 2026-10-14 | 0 | 18 | 6 | 4 | 1 | 23 |
-| 90d | 2026-09-14 | 0 | 22 | 7 | 4 | 3 | 26 |
-| last180d | 2026-06-16 | 2 | 60 | 9 | 13 | 5 | 115 |
-| 360d | 2025-12-18 | 3 | 106 | 11 | 26 | 15 | 219 |
-| last720d | 2024-12-23 | 4 | 197 | 13 | 60 | 26 | 477 |
+| 30d | 2026-11-14 | 0 | 11 | 5 | 2 | 1 | 12 |
+| last60d | 2026-10-15 | 0 | 18 | 7 | 4 | 1 | 23 |
+| 90d | 2026-09-15 | 0 | 22 | 7 | 4 | 2 | 26 |
+| last180d | 2026-06-17 | 2 | 60 | 10 | 13 | 5 | 115 |
+| 360d | 2025-12-19 | 3 | 105 | 12 | 26 | 15 | 219 |
+| last720d | 2024-12-24 | 4 | 197 | 14 | 60 | 26 | 477 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for papis lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:52:07Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:03:30Z._
