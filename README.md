@@ -14,12 +14,12 @@ x install papis
 
 ## Code insight
 
-Total: **88,966** lines of code across **372** files in the top 5 languages.
+Total: **90,549** lines of code across **372** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 39,455 | 0 | 0 | 57 |
-| Python | 28,714 | 1,514 | 7,336 | 233 |
+| Python | 30,295 | 1,515 | 7,695 | 233 |
 | Html | 14,653 | 403 | 3,457 | 29 |
 | ReStructuredText | 2,916 | 0 | 1,290 | 48 |
 | Yaml | 1,724 | 0 | 0 | 5 |
@@ -33,27 +33,27 @@ Total: **88,966** lines of code across **372** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.16.1` (2026-09-13)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-16
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 1,816 · **Forks**: 137 · **Open issues**: 461 · **Contributors**: 62
+- **Stars**: 1,816 · **Forks**: 137 · **Open issues**: 465 · **Contributors**: 63
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 661 · **Open PRs**: 17 · **Closed issues**: 389 · **Open issues**: 72 · **Commits**: 3680
+- **Releases**: 14 · **Merged PRs**: 664 · **Open PRs**: 17 · **Closed issues**: 390 · **Open issues**: 75 · **Commits**: 3688
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 11 | 6 | 2 | 1 | 12 |
-| last60d | 2026-10-16 | 0 | 18 | 8 | 4 | 1 | 23 |
-| 90d | 2026-09-16 | 0 | 22 | 8 | 4 | 2 | 26 |
-| last180d | 2026-06-18 | 2 | 59 | 11 | 13 | 5 | 115 |
-| 360d | 2025-12-20 | 3 | 105 | 13 | 26 | 15 | 219 |
-| last720d | 2024-12-25 | 4 | 197 | 15 | 60 | 26 | 477 |
+| 30d | 2026-11-16 | 0 | 14 | 6 | 3 | 4 | 17 |
+| last60d | 2026-10-17 | 0 | 21 | 8 | 5 | 4 | 28 |
+| 90d | 2026-09-17 | 0 | 25 | 8 | 5 | 5 | 31 |
+| last180d | 2026-06-19 | 2 | 62 | 11 | 14 | 8 | 120 |
+| 360d | 2025-12-21 | 3 | 108 | 13 | 27 | 18 | 224 |
+| last720d | 2024-12-26 | 4 | 200 | 15 | 61 | 29 | 485 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for papis lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:15:11Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T13:27:27Z._
