@@ -24,6 +24,16 @@ Total: **90,549** lines of code across **372** files in the top 5 languages.
 | ReStructuredText | 2,916 | 0 | 1,290 | 48 |
 | Yaml | 1,724 | 0 | 0 | 5 |
 
+## OpenSSF Scorecard
+
+Overall score: **4.6 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (2/10) — Found 2/8 approved changesets -- score normalized to 2
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## Source
 
 - **Upstream**: <https://github.com/papis/papis>
@@ -38,22 +48,22 @@ Total: **90,549** lines of code across **372** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,816 · **Forks**: 137 · **Open issues**: 465 · **Contributors**: 63
+- **Stars**: 1,817 · **Forks**: 138 · **Open issues**: 465 · **Contributors**: 63
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 664 · **Open PRs**: 17 · **Closed issues**: 390 · **Open issues**: 75 · **Commits**: 3688
+- **Releases**: 14 · **Merged PRs**: 664 · **Open PRs**: 21 · **Closed issues**: 390 · **Open issues**: 75 · **Commits**: 3688
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 14 | 6 | 3 | 4 | 17 |
-| last60d | 2026-10-17 | 0 | 21 | 8 | 5 | 4 | 28 |
-| 90d | 2026-09-17 | 0 | 25 | 8 | 5 | 5 | 31 |
-| last180d | 2026-06-19 | 2 | 62 | 11 | 14 | 8 | 120 |
-| 360d | 2025-12-21 | 3 | 108 | 13 | 27 | 18 | 224 |
-| last720d | 2024-12-26 | 4 | 200 | 15 | 61 | 29 | 485 |
+| 30d | 2026-11-18 | 0 | 14 | 10 | 3 | 4 | 17 |
+| last60d | 2026-10-19 | 0 | 21 | 12 | 5 | 4 | 28 |
+| 90d | 2026-09-19 | 0 | 24 | 12 | 5 | 5 | 31 |
+| last180d | 2026-06-21 | 2 | 62 | 15 | 14 | 8 | 120 |
+| 360d | 2025-12-23 | 3 | 108 | 17 | 27 | 18 | 224 |
+| last720d | 2024-12-28 | 4 | 200 | 19 | 61 | 29 | 485 |
 
 ## Release assets
 
@@ -71,4 +81,4 @@ Install metadata for papis lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:27:27Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:13:21Z._
