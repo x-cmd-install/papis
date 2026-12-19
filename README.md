@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,817 · **Forks**: 138 · **Open issues**: 465 · **Contributors**: 63
+- **Stars**: 1,817 · **Forks**: 139 · **Open issues**: 466 · **Contributors**: 63
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 664 · **Open PRs**: 21 · **Closed issues**: 390 · **Open issues**: 75 · **Commits**: 3688
+- **Releases**: 14 · **Merged PRs**: 664 · **Open PRs**: 22 · **Closed issues**: 390 · **Open issues**: 76 · **Commits**: 3688
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 14 | 10 | 3 | 4 | 17 |
-| last60d | 2026-10-19 | 0 | 21 | 12 | 5 | 4 | 28 |
-| 90d | 2026-09-19 | 0 | 24 | 12 | 5 | 5 | 31 |
-| last180d | 2026-06-21 | 2 | 62 | 15 | 14 | 8 | 120 |
-| 360d | 2025-12-23 | 3 | 108 | 17 | 27 | 18 | 224 |
-| last720d | 2024-12-28 | 4 | 200 | 19 | 61 | 29 | 485 |
+| 30d | 2026-11-19 | 0 | 13 | 10 | 3 | 5 | 17 |
+| last60d | 2026-10-20 | 0 | 21 | 13 | 5 | 5 | 28 |
+| 90d | 2026-09-20 | 0 | 24 | 13 | 5 | 6 | 31 |
+| last180d | 2026-06-22 | 2 | 61 | 16 | 14 | 9 | 120 |
+| 360d | 2025-12-24 | 3 | 108 | 18 | 27 | 19 | 224 |
+| last720d | 2024-12-29 | 4 | 200 | 20 | 61 | 30 | 485 |
 
 ## Release assets
 
@@ -71,6 +71,16 @@ Lowest-scoring checks:
 |-------|-----:|--------|
 | [papis-0.16.1-py3-none-any.whl](https://github.com/papis/papis/releases/download/v0.16.1/papis-0.16.1-py3-none-any.whl) | 309.4 KiB | `other` |
 | [papis-0.16.1.tar.gz](https://github.com/papis/papis/releases/download/v0.16.1/papis-0.16.1.tar.gz) | 1.3 MiB | `native/unknown` |
+
+## Distribution status
+
+Reported by **13** distros on [repology.org](https://repology.org/project/papis). **3** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.16.1` | ✅ latest |
+| Nix unstable | `0.16.0` | ⚠️ outdated |
+| Void | `0.15.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -81,4 +91,4 @@ Install metadata for papis lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:13:21Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:44:27Z._
