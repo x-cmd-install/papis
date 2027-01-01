@@ -131,6 +131,33 @@
     - octvs@posteo.de
   licenses:
     - GPL-3.0-only
+- repo: vaur
+  srcname: papis
+  binname: papis
+  visiblename: papis
+  version: 0.16.1
+  origversion: 0.16.1-1
+  status: newest
+  summary: Command-line document and bibliography manager
+  maintainers:
+    - gesh@aur
+    - tuurep@aur
+  licenses:
+    - GPL-3.0-or-later
+- repo: vaur
+  srcname: papis-git
+  binname: papis-git
+  visiblename: papis-git
+  version: 0.16.1.r0.gfea7958a
+  origversion: 0.16.1.r0.gfea7958a-1
+  status: rolling
+  summary: Command-line document and bibliography manager
+  maintainers:
+    - sonam@aur
+    - gesh@aur
+    - tuurep@aur
+  licenses:
+    - GPL-3.0-or-later
 - repo: void_x86_64
   subrepo: x86_64
   srcname: papis
