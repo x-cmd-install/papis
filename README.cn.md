@@ -26,13 +26,13 @@ x install papis
 
 ## OpenSSF Scorecard 评分
 
-总评分: **4.6 / 10**
+总评分: **4.9 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (2/10) — Found 2/8 approved changesets -- score normalized to 2
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Security-Policy** (0/10) — security policy file not detected
 
 ## 源代码
 
@@ -43,7 +43,7 @@ x install papis
 ## 发布
 
 - **最新版本**: `v0.16.1` (2026-09-13)
-- **最近提交**: 2026-12-24
+- **最近提交**: 2027-01-01
 - **Release 含资产**: 2 个
 
 ## 流行度
@@ -52,18 +52,18 @@ x install papis
 
 ## 累计统计
 
-- **发布数**: 14 · **已合并 PR**: 668 · **开放 PR**: 21 · **已关闭 issue**: 391 · **开放 issue**: 75 · **提交数**: 3695
+- **发布数**: 14 · **已合并 PR**: 669 · **开放 PR**: 21 · **已关闭 issue**: 391 · **开放 issue**: 75 · **提交数**: 3696
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 11 | 9 | 3 | 4 | 13 |
-| last60d | 2026-11-01 | 0 | 21 | 12 | 6 | 4 | 27 |
-| 90d | 2026-10-02 | 0 | 26 | 12 | 6 | 5 | 34 |
-| last180d | 2026-07-04 | 2 | 59 | 15 | 15 | 8 | 116 |
-| 360d | 2026-01-05 | 3 | 110 | 17 | 26 | 12 | 219 |
-| last720d | 2025-01-10 | 4 | 204 | 19 | 62 | 29 | 492 |
+| 30d | 2026-12-02 | 0 | 12 | 9 | 3 | 4 | 14 |
+| last60d | 2026-11-02 | 0 | 21 | 12 | 6 | 4 | 28 |
+| 90d | 2026-10-03 | 0 | 26 | 12 | 6 | 5 | 35 |
+| last180d | 2026-07-05 | 2 | 60 | 15 | 15 | 8 | 117 |
+| 360d | 2026-01-06 | 3 | 110 | 17 | 26 | 12 | 220 |
+| last720d | 2025-01-11 | 4 | 205 | 19 | 62 | 29 | 493 |
 
 ## Release 资产
 
@@ -71,6 +71,16 @@ x install papis
 |------|-----:|----------|
 | [papis-0.16.1-py3-none-any.whl](https://github.com/papis/papis/releases/download/v0.16.1/papis-0.16.1-py3-none-any.whl) | 309.4 KiB | `other` |
 | [papis-0.16.1.tar.gz](https://github.com/papis/papis/releases/download/v0.16.1/papis-0.16.1.tar.gz) | 1.3 MiB | `native/unknown` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/papis) 上共有 **15** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**8** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.16.1` | ✅ latest |
+| Nix unstable | `0.16.0` | ⚠️ outdated |
+| Void | `0.15.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -81,4 +91,4 @@ papis 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:14:38Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:32:13Z._
