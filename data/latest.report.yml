@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.16.1"
   latestRelease: "v0.16.1"
   latestPrerelease: "v0.14rc3"
-  collectedAt: 2027-01-01T07:32:05Z
+  collectedAt: 2027-01-02T07:04:12Z
 timeline:
   created: 2017-02-21
   lastCommit: 2027-01-01
@@ -35,23 +35,23 @@ language:
 totalBytes: 4120815
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
-    mergedPR: 12
-    openPR: 9
+    mergedPR: 11
+    openPR: 8
     closedIssue: 3
     openIssue: 4
     commit: 14
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 21
-    openPR: 12
+    openPR: 11
     closedIssue: 6
     openIssue: 4
     commit: 28
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 26
     openPR: 12
@@ -59,15 +59,15 @@ recent:
     openIssue: 5
     commit: 35
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 2
-    mergedPR: 60
+    mergedPR: 59
     openPR: 15
     closedIssue: 15
     openIssue: 8
     commit: 117
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 3
     mergedPR: 110
     openPR: 17
@@ -75,7 +75,7 @@ recent:
     openIssue: 12
     commit: 220
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 4
     mergedPR: 205
     openPR: 19
@@ -91,7 +91,7 @@ total:
   commit: 3696
 ---
 path: /home/runner/.x-repo/github.com/papis/papis
-collectedAt: 2027-01-01T07:32:07Z
+collectedAt: 2027-01-02T07:04:14Z
 loc:
   Json:
     code: 39455
